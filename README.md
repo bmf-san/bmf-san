@@ -28,7 +28,7 @@ Aspiring to be an architect who improves the long-term value of organizations an
 | CLI Tools | [ggc](https://github.com/bmf-san/ggc) | Modern Git CLI tool with incremental search UI. |
 | CLI Tools | [gohan](https://github.com/bmf-san/gohan) | A simple and fast static site generator in Go with incremental build support. |
 | Web Application | [gobel-api](https://github.com/bmf-san/gobel-api) | Headless CMS written in Go. |
-| Web Application | [bmf-tech](https://github.com/bmf-san/bmf-tech) | Personal tech blog. |
+| Web Application | [bmf-tech](https://bmf-tech.com) | Personal tech blog. |
 | Templates | [go-clean-architecture-web-application-boilerplate](https://github.com/bmf-san/go-clean-architecture-web-application-boilerplate) | Web application boilerplate using Go and Clean Architecture. |
 | Framework | [sleyt](https://github.com/bmf-san/sleyt) | A minimal and modern CSS framework. |
 | Mobile Apps | [Notifify](https://apps.apple.com/jp/app/notifify/id6762620021) | A minimal notification-only reminder app for iOS — no completion tracking, just reminds you. |
